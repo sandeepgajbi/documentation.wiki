@@ -96,13 +96,13 @@ Understanding these exposures is crucial for managing risk in portfolios that in
 #### 2. **Convert EUR Interest Payment to USD**:
    - Convert the EUR interest payment at the current exchange rate to USD.
     
-   ` EUR Interest Payment in USD  = €135,000 * 1.12 =  51,200`
+   ` EUR Interest Payment in USD  = €135,000 * 1.12 =  151,200`
     
 
 #### 3. **Calculate Net Cash Flow in USD**:
    - Since the swap involves two different currencies, we need to compare the cash flows in a single currency. Here, we’ll convert the EUR payment to USD and then subtract it from the USD payment.
    
-    `Net Cash Flow in USD  =  00,000 -  51,200 =  8,800`
+    `Net Cash Flow in USD  =  200,000 -  151,200 =  48,800`
  
    - This amount reflects the USD side’s gain in this period. However, the exposure to the counterparty will consider the full mark-to-market value of the swap.
 
@@ -111,7 +111,7 @@ Understanding these exposures is crucial for managing risk in portfolios that in
      - The **USD leg** remains at $10 million.
      - The **EUR leg** needs to be converted to USD at the current exchange rate:
 
-`EUR Notional in USD  = €9,000,000 * 1.12 =  0,080,000`
+`EUR Notional in USD  = €9,000,000 * 1.12 =  10,080,000`
 
     - The difference represents the **mark-to-market exposure** to exchange rate fluctuations.
 
