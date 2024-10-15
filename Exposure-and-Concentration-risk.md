@@ -117,7 +117,7 @@ Understanding these exposures is crucial for managing risk in portfolios that in
 
 #### 5. **Calculate the Mark-to-Market Exposure**:
 
-` Exposure  =  0,080,000 - 0000,000 = 0,000`
+` Exposure = $10,080,000−$10,000,000 = $80,000`
  
    - This means there is an **exposure of $80,000** due to exchange rate fluctuations. Since this is positive, it indicates that if the USD leg were to settle today, there would be a gain of $80,000 due to favorable currency movements.
 
